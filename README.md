@@ -121,9 +121,9 @@ src/
 Este proyecto está bajo la Licencia MIT - ver el archivo LICENSE para detalles.
 
 ## Contacto
-- Desarrollador: [Tu Nombre]
-- Email: [tu.email@ejemplo.com]
-- GitHub: [tu-usuario]
+- Desarrollador: [WILDER SANTAMARIA OLIVOS]
+- Email: [wildersantamaria14@gmail.com]
+- GitHub: [WilderSAantamaria18]
 
 ## Historial de Versiones
 - **v1.0.0** - Versión inicial con funcionalidades básicas de gestión
